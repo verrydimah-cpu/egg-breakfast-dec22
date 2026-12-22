@@ -8,9 +8,9 @@ not writable.
 import os
 
 ENTRY = (
-    "Scatter grated sharp cheddar in a sizzling pan, crack one egg onto it, "
-    "and fry untouched until cheese becomes crisp golden lace around a "
-    "molten yolk; slide onto toast."
+    "Scatter sharp cheddar in a hot nonstick pan, crack one egg over it, "
+    "cover briefly, then fry until cheese becomes crackly golden lace "
+    "around a jammy yolk; slide onto garlic toast."
 )
 
 
